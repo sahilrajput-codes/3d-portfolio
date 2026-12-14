@@ -22,6 +22,15 @@ import blender from "./tech/blender.svg";
 import tailwind from "./tech/tailwind.png";
 import java from "./tech/java.svg";
 import photoshop from "./tech/photoshop.svg";
+import docker from "./tech/docker.svg";
+import aws from "./tech/aws.svg";
+import hibernate from "./tech/hibernate.svg";
+import githubActions from "./tech/github-actions.svg";
+import linux from "./tech/linux.svg";
+import maven from "./tech/maven.svg";
+import restApi from "./tech/rest-api.svg";
+import postman from "./tech/postman.svg";
+import intellij from "./tech/intellij.svg";
 
 import xangars from "./company/xangars.png";
 import otu from "./company/otu.png";
@@ -54,6 +63,15 @@ export {
   blender,
   java,
   photoshop,
+  docker,
+  aws,
+  hibernate,
+  githubActions,
+  linux,
+  maven,
+  restApi,
+  postman,
+  intellij,
   xangars,
   otu,
   carrent,

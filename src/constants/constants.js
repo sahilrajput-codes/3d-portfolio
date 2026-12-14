@@ -73,18 +73,22 @@ export const navLinks = [
 const services = [
     {
         title: "Backend Developer",
+        description: "Designing scalable Java, Spring Boot & enterprise REST APIs.",
         icon: web,
     },
     {
-        title: "knowledge seeker",
+        title: "Cloud & Deployment",
+        description: "Managing Docker, AWS, Linux & production server releases.",
         icon: backend,
     },
     {
-        title: "Content Creator",
+        title: "Technical Blogger",
+        description: "Writing and sharing development insights on Hashnode.",
         icon: creator,
     },
     {
-        title: "Learner",
+        title: "Continuous Learner",
+        description: "Actively exploring AI/ML, React, and Flutter.",
         icon: mobile,
     },
 ];
@@ -243,6 +247,59 @@ const technologies = [
         status: "Learning",
     },
 ];
+
+const aboutContent = {
+    subtitle: "Introduction",
+    title: "Overview.",
+    bio: [
+        `${getYearsOfExperience()} years experienced Java Backend Developer with a strong foundation in enterprise-level application development. Proficient in Java, Spring Framework, Spring Boot, Hibernate, and Python, with hands-on experience in Agile and Scrum workflows.`,
+        "Passionate about writing clean, reliable, and scalable backend systems while continuously exploring emerging technologies including Artificial Intelligence, Machine Learning, React, and Flutter.",
+    ],
+    highlights: [
+        {
+            value: `${getYearsOfExperience()} Years`,
+            label: "Backend Experience",
+        },
+        {
+            value: "Java & Spring",
+            label: "Enterprise APIs",
+        },
+        {
+            value: "Cloud & CI/CD",
+            label: "Docker · AWS · Linux",
+        },
+    ],
+    interestsTitle: "Beyond Coding",
+    interests: [
+        {
+            id: "blogging",
+            title: "Blogging",
+            description: "Writing and sharing engineering ideas and tech articles on",
+            linkText: "Hashnode",
+            href: "https://sahilrajput.hashnode.dev",
+        },
+        {
+            id: "photoshop",
+            title: "Photoshop",
+            description: "Skilled in image editing, manipulation, and creating clean visual designs.",
+        },
+        {
+            id: "gaming",
+            title: "Gaming",
+            description: "Avid gamer across single-player and multiplayer platforms.",
+        },
+    ],
+    ctaLinks: [
+        {
+            label: "Explore Tech Stack",
+            to: "/tech",
+        },
+        {
+            label: "View Experience",
+            to: "/work",
+        },
+    ],
+};
 
 const experiences = [
     {
@@ -421,4 +478,4 @@ const contactLinks = [
     },
 ];
 
-export { services, technologies, techStatuses, experiences, testimonials, projects, contactLinks, getYearsOfExperience };
+export { services, aboutContent, technologies, techStatuses, experiences, testimonials, projects, contactLinks, getYearsOfExperience };

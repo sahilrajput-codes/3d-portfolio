@@ -32,6 +32,17 @@ import {
     photoshop,
 } from "../assets";
 
+const CAREER_START_DATE = new Date(2020, 6, 1); // July 2020
+
+const getYearsOfExperience = () => {
+    const now = new Date();
+    const totalMonths =
+        (now.getFullYear() - CAREER_START_DATE.getFullYear()) * 12 +
+        (now.getMonth() - CAREER_START_DATE.getMonth());
+    const years = Math.floor(totalMonths / 12);
+    return `${years}+`;
+};
+
 export const navLinks = [
     {
         id: "/",
@@ -410,4 +421,4 @@ const contactLinks = [
     },
 ];
 
-export { services, technologies, techStatuses, experiences, testimonials, projects, contactLinks };
+export { services, technologies, techStatuses, experiences, testimonials, projects, contactLinks, getYearsOfExperience };

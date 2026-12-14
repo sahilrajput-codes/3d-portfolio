@@ -21,7 +21,7 @@
     "react-parallax-tilt": "^1.7.114",
     "react-router-dom": "^7.18.7",
     "react-vertical-timeline-component": "^3.6.0",
-    "sweetalert2": "^11.7.3",
+    "sweetalert2": "^11.26.27",
     "sweetalert2-react-content": "^5.0.7",
     "three": "^0.150.1"
   },

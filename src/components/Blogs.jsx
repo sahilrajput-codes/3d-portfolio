@@ -100,7 +100,7 @@ const parseRssXml = (xmlText) => {
 }
 
 const fetchAllPostsFromXml = async () => {
-  const res = await fetchWithTimeout('/blogs.xml')
+  const res = await fetchWithTimeout('/rss-feed.xml')
   const xmlText = await res.text()
   return parseRssXml(xmlText)
 }

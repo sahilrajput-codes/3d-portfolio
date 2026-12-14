@@ -7,7 +7,7 @@ export default defineConfig({
   plugins: [react()],
   server: {
     proxy: {
-      '/blogs.xml': {
+      '/rss-feed.xml': {
         target: 'https://sahilrajput.hashnode.dev',
         changeOrigin: true,
         rewrite: () => '/rss.xml',

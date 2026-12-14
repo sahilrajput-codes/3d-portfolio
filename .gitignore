@@ -11,7 +11,7 @@ node_modules
 dist
 dist-ssr
 build
-public/blogs.xml
+public/rss-feed.xml
 *.local
 ./build
 

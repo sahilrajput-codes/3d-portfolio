@@ -26,7 +26,7 @@ jobs:
         run: npm ci
 
       - name: Fetch latest Hashnode RSS feed
-        run: curl -fsSL https://sahilrajput.hashnode.dev/rss.xml -o public/blogs.xml
+        run: curl -fsSL https://sahilrajput.hashnode.dev/rss.xml -o public/rss-feed.xml
 
       - name: Build project
         run: npm run build

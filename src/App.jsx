@@ -5,7 +5,7 @@ const App = () => {
 
   return (
     <BrowserRouter>
-      <div className="relative z-0 bg-primary">
+      <div className="relative z-0 bg-primary min-h-screen">
         <div className="bg-hero-pattern bg-cover bg-no-repeat bg-center">
           <Navbar />
           <Routes>
@@ -14,7 +14,7 @@ const App = () => {
             <Route path="/work" element={<Experience />} />
             <Route path="/tech" element={<Tech />} />
             <Route path="/contact" element={
-              <div className="relative z-0">
+              <div className="relative z-0 min-h-screen">
                 <Contact />
                 <StarsCanvas />
               </div>} />

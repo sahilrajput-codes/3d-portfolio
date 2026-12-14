@@ -17,9 +17,9 @@ const Tech = () => {
           Technologies I Use & Learn.
         </h2>
       </motion.div>
-      <div className="flex flex-row flex-wrap justify-around">
+      <div className="flex flex-row flex-wrap justify-around gap-10 mt-10">
         {technologies.map((tech) => (
-          <div className="w-[28] h-[28]" key={tech.name}>
+          <div className="w-28 h-28" key={tech.name}>
             <BallCanvas icon={tech.icon} />
           </div>
         ))}

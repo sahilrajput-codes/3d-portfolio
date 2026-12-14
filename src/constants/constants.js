@@ -9,14 +9,21 @@ import {
     css,
     reactjs,
     python,
-    tailwind,
     MySql,
     mongodb,
     git,
     flutter,
     django,
     springboot,
-    blender,
+    hibernate,
+    docker,
+    aws,
+    githubActions,
+    linux,
+    maven,
+    restApi,
+    postman,
+    intellij,
     xangars,
     otu,
     carrent,
@@ -71,67 +78,158 @@ const services = [
     },
 ];
 
+const techStatuses = [
+    {
+        name: "Core",
+        badgeClass: "text-[#c4b5fd] bg-[#915eff]/15 border-[#915eff]/30",
+    },
+    {
+        name: "Working Knowledge",
+        badgeClass: "text-emerald-300 bg-emerald-500/10 border-emerald-400/30",
+    },
+    {
+        name: "Learning",
+        badgeClass: "text-sky-300 bg-sky-500/10 border-sky-400/30",
+    },
+];
+
 const technologies = [
+    // Backend
     {
         name: "Java",
         icon: java,
+        category: "Backend",
+        status: "Core",
     },
     {
-        name: "SpringBoot",
+        name: "Spring Boot",
         icon: springboot,
+        category: "Backend",
+        status: "Core",
     },
     {
-        name: "git",
-        icon: git,
+        name: "Hibernate",
+        icon: hibernate,
+        category: "Backend",
+        status: "Core",
     },
     {
-        name: "MySql",
-        icon: MySql,
+        name: "REST APIs",
+        icon: restApi,
+        category: "Backend",
+        status: "Core",
     },
     {
-        name: "React JS",
-        icon: reactjs,
+        name: "Maven",
+        icon: maven,
+        category: "Backend",
+        status: "Core",
     },
     {
         name: "Python",
         icon: python,
+        category: "Backend",
+        status: "Core",
     },
     {
         name: "Django",
         icon: django,
+        category: "Backend",
+        status: "Learning",
     },
+    // Databases
     {
-        name: "HTML 5",
-        icon: html,
+        name: "MySQL",
+        icon: MySql,
+        category: "Databases",
+        status: "Core",
     },
-    {
-        name: "CSS 3",
-        icon: css,
-    },
-    {
-        name: "JavaScript",
-        icon: javascript,
-    },
-    {
-        name: "Flutter",
-        icon: flutter,
-    },
-    /*{
-        name: "Tailwind CSS",
-        icon: tailwind,
-    },
-    {
-        name: "Blender",
-        icon: blender,
-    },
-    */
     {
         name: "MongoDB",
         icon: mongodb,
+        category: "Databases",
+        status: "Learning",
+    },
+    // Cloud & DevOps
+    {
+        name: "Linux",
+        icon: linux,
+        category: "Cloud & DevOps",
+        status: "Core",
+    },
+    {
+        name: "Docker",
+        icon: docker,
+        category: "Cloud & DevOps",
+        status: "Working Knowledge",
+    },
+    {
+        name: "AWS",
+        icon: aws,
+        category: "Cloud & DevOps",
+        status: "Working Knowledge",
+    },
+    {
+        name: "GitHub Actions",
+        icon: githubActions,
+        category: "Cloud & DevOps",
+        status: "Working Knowledge",
+    },
+    // Tools & Design
+    {
+        name: "Git",
+        icon: git,
+        category: "Tools & Design",
+        status: "Core",
+    },
+    {
+        name: "IntelliJ IDEA",
+        icon: intellij,
+        category: "Tools & Design",
+        status: "Core",
+    },
+    {
+        name: "Postman",
+        icon: postman,
+        category: "Tools & Design",
+        status: "Core",
     },
     {
         name: "Photoshop",
         icon: photoshop,
+        category: "Tools & Design",
+        status: "Core",
+    },
+    // Frontend & Mobile
+    {
+        name: "JavaScript",
+        icon: javascript,
+        category: "Frontend & Mobile",
+        status: "Core",
+    },
+    {
+        name: "HTML 5",
+        icon: html,
+        category: "Frontend & Mobile",
+        status: "Core",
+    },
+    {
+        name: "CSS 3",
+        icon: css,
+        category: "Frontend & Mobile",
+        status: "Core",
+    },
+    {
+        name: "React JS",
+        icon: reactjs,
+        category: "Frontend & Mobile",
+        status: "Learning",
+    },
+    {
+        name: "Flutter",
+        icon: flutter,
+        category: "Frontend & Mobile",
+        status: "Learning",
     },
 ];
 
@@ -312,4 +410,4 @@ const contactLinks = [
     },
 ];
 
-export { services, technologies, experiences, testimonials, projects, contactLinks };
+export { services, technologies, techStatuses, experiences, testimonials, projects, contactLinks };

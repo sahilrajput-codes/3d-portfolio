@@ -32,13 +32,18 @@ import {
     photoshop,
 } from "../assets";
 
-const CAREER_START_DATE = new Date(2020, 6, 1); // July 2020
+const CAREER_START_YEAR = 2020;
+const CAREER_START_MONTH = 7; // July 2020 (IST)
 
 const getYearsOfExperience = () => {
-    const now = new Date();
-    const totalMonths =
-        (now.getFullYear() - CAREER_START_DATE.getFullYear()) * 12 +
-        (now.getMonth() - CAREER_START_DATE.getMonth());
+    const parts = new Intl.DateTimeFormat("en-US", {
+        timeZone: "Asia/Kolkata",
+        year: "numeric",
+        month: "numeric",
+    }).formatToParts(new Date());
+    const currentYear = Number(parts.find((p) => p.type === "year")?.value);
+    const currentMonth = Number(parts.find((p) => p.type === "month")?.value);
+    const totalMonths = (currentYear - CAREER_START_YEAR) * 12 + (currentMonth - CAREER_START_MONTH);
     const years = Math.floor(totalMonths / 12);
     return `${years}+`;
 };
@@ -60,10 +65,10 @@ export const navLinks = [
         id: "/tech",
         title: "Tech",
     },
-    /*{
-        id: "blogs",
+    {
+        id: "/blogs",
         title: "Blogs",
-    },*/
+    },
     {
         id: "/contact",
         title: "Contact",
@@ -298,6 +303,10 @@ const aboutContent = {
             label: "View Experience",
             to: "/work",
         },
+        {
+            label: "Read My Blogs",
+            to: "/blogs",
+        },
     ],
 };
 
@@ -478,4 +487,14 @@ const contactLinks = [
     },
 ];
 
-export { services, aboutContent, technologies, techStatuses, experiences, testimonials, projects, contactLinks, getYearsOfExperience };
+const blogConfig = {
+    subtitle: "My Writing",
+    title: "Blogs.",
+    description:
+        "Deep dives into backend development, Java, Spring Boot, APIs, databases, and scalable systems — live from Sahil's Terminal on Hashnode.",
+    rssUrl: "https://sahilrajput.hashnode.dev/rss.xml",
+    hashnodeHost: "sahilrajput.hashnode.dev",
+    blogUrl: "https://sahilrajput.hashnode.dev",
+};
+
+export { services, aboutContent, blogConfig, technologies, techStatuses, experiences, testimonials, projects, contactLinks, getYearsOfExperience };

@@ -4,6 +4,8 @@ on:
   push:
     branches:
       - master
+  schedule:
+    - cron: '30 0 * * *' # Daily 6:00 AM IST sync for new Hashnode blog posts
   workflow_dispatch:
 
 jobs:
@@ -22,6 +24,9 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
+
+      - name: Fetch latest Hashnode RSS feed
+        run: curl -fsSL https://sahilrajput.hashnode.dev/rss.xml -o public/blogs.xml
 
       - name: Build project
         run: npm run build

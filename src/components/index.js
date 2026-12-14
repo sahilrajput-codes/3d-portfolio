@@ -6,6 +6,7 @@ import Tech from './Tech';
 import Experience from './Experience';
 import Contact from './Contact';
 import Blogs from './Blogs';
+import Footer from './Footer';
 
 export {
   Hero,
@@ -15,6 +16,7 @@ export {
   Experience,
   Contact,
   Blogs,
+  Footer,
   EarthCanvas,
   ComputersCanvas,
   StarsCanvas

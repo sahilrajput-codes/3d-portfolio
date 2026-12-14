@@ -48,6 +48,15 @@ const getYearsOfExperience = () => {
     return `${years}+`;
 };
 
+export const pageTitles = {
+    "/": "Sahil Rajput | Java Backend Developer",
+    "/about": "About | Sahil Rajput",
+    "/work": "Work Experience | Sahil Rajput",
+    "/tech": "Tech Stack | Sahil Rajput",
+    "/blogs": "Blogs | Sahil Rajput",
+    "/contact": "Contact | Sahil Rajput",
+};
+
 export const navLinks = [
     {
         id: "/",

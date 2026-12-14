@@ -279,4 +279,37 @@ const projects = [
     },
 ];
 
-export { services, technologies, experiences, testimonials, projects };
+const contactLinks = [
+    {
+        id: "email",
+        label: "Email",
+        value: "rajputsahil.2204@gmail.com",
+        href: "mailto:rajputsahil.2204@gmail.com",
+    },
+    {
+        id: "linkedin",
+        label: "LinkedIn",
+        value: "linkedin.com/in/rajputsahil",
+        href: "https://www.linkedin.com/in/rajputsahil",
+    },
+    {
+        id: "github",
+        label: "GitHub",
+        value: "github.com/sahilrajput-codes",
+        href: "https://github.com/sahilrajput-codes",
+    },
+    {
+        id: "hashnode",
+        label: "Hashnode",
+        value: "sahilrajput.hashnode.dev",
+        href: "https://sahilrajput.hashnode.dev",
+    },
+    {
+        id: "phone",
+        label: "Phone",
+        value: "+91 73598 80845",
+        href: "tel:+917359880845",
+    },
+];
+
+export { services, technologies, experiences, testimonials, projects, contactLinks };

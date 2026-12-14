@@ -1,5 +1,5 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import { About, Blogs, Contact, Experience, Hero, Navbar, Tech, StarsCanvas } from "./components"
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import { About, Blogs, Contact, Experience, Footer, Hero, Navbar, Tech, StarsCanvas } from "./components"
 
 const App = () => {
 
@@ -19,7 +19,9 @@ const App = () => {
                 <Contact />
                 <StarsCanvas />
               </div>} />
+            <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
+          <Footer />
         </div>
       </div>
     </BrowserRouter>

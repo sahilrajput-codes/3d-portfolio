@@ -6,7 +6,7 @@ import CanvasLoader from "../Loader"
 
 const Computers = () => {
 
-  const coumputer = useGLTF("./desktop_pc/scene.gltf");
+  const coumputer = useGLTF("/desktop_pc/scene.gltf");
   return (
     <mesh>
       <hemisphereLight intensity={0.15} groundColor="green" />

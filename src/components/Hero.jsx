@@ -111,19 +111,31 @@ const Hero = () => {
             </Link>
 
             <div className='flex items-center gap-2.5 sm:ml-2'>
-              {socialLinks.map((social) => (
-                <a
-                  key={social.id}
-                  href={social.href}
-                  target='_blank'
-                  rel='noopener noreferrer'
-                  aria-label={social.label}
-                  title={social.label}
-                  className='w-11 h-11 rounded-xl bg-tertiary/90 hover:bg-[#1e1845] border border-white/15 hover:border-[#915eff]/60 text-secondary hover:text-white flex items-center justify-center transition-all duration-200'
-                >
-                  <SocialIcon id={social.id} />
-                </a>
-              ))}
+              {socialLinks.map((social) =>
+                social.id === 'hashnode' ? (
+                  <Link
+                    key={social.id}
+                    to='/blogs'
+                    aria-label='Blogs'
+                    title='Read My Blogs'
+                    className='w-11 h-11 rounded-xl bg-tertiary/90 hover:bg-[#1e1845] border border-white/15 hover:border-[#915eff]/60 text-secondary hover:text-white flex items-center justify-center transition-all duration-200'
+                  >
+                    <SocialIcon id={social.id} />
+                  </Link>
+                ) : (
+                  <a
+                    key={social.id}
+                    href={social.href}
+                    target='_blank'
+                    rel='noopener noreferrer'
+                    aria-label={social.label}
+                    title={social.label}
+                    className='w-11 h-11 rounded-xl bg-tertiary/90 hover:bg-[#1e1845] border border-white/15 hover:border-[#915eff]/60 text-secondary hover:text-white flex items-center justify-center transition-all duration-200'
+                  >
+                    <SocialIcon id={social.id} />
+                  </a>
+                )
+              )}
             </div>
           </div>
         </motion.div>

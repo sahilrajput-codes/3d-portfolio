@@ -10,31 +10,31 @@ jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
 
-  steps:
-    - name: Checkout source repo
-      uses: actions/checkout@v4
+    steps:
+      - name: Checkout source repo
+        uses: actions/checkout@v4
 
-    - name: Setup Node.js
-      uses: actions/setup-node@v4
-      with:
-        node-version: 20
-        cache: npm
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
 
-    - name: Install dependencies
-      run: npm ci
+      - name: Install dependencies
+        run: npm ci
 
-    - name: Build project
-      run: npm run build
+      - name: Build project
+        run: npm run build
 
-    # SPA fallback so refreshing /about, /work, /tech, /contact doesn't 404 on GitHub Pages
-    - name: Create 404.html fallback for React Router
-      run: cp build/index.html build/404.html
+      # SPA fallback so refreshing /about, /work, /tech, /contact doesn't 404 on GitHub Pages
+      - name: Create 404.html fallback for React Router
+        run: cp build/index.html build/404.html
 
-    - name: Deploy to separate github.io repo
-      uses: peaceiris/actions-gh-pages@v4
-      with:
-        personal_token: ${{ secrets.DEPLOY_TOKEN }}
-        external_repository: sahilrajput-codes.Github.io
-        publish_branch: main
-        publish_dir: ./build
-        # cname: yourdomain.com  # Uncomment if you use a custom domain  
+      - name: Deploy to separate github.io repo
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          personal_token: ${{ secrets.DEPLOY_TOKEN }}
+          external_repository: sahilrajput-codes.Github.io
+          publish_branch: main
+          publish_dir: ./build
+          # cname: yourdomain.com  # Uncomment if you use a custom domain  
